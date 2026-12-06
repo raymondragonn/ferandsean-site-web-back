@@ -22,7 +22,7 @@ mysql -u <user> -p < create_table.sql   # creates the boda_invitaciones database
 php -S localhost:8000
 ```
 
-Database connection settings live in `config.php`; SMTP settings are in `index.php`.
+Database connection settings live in `config.php`. The SMTP login is read from the environment variables `SMTP_USER` and `SMTP_PASS` (e.g. `SMTP_USER=... SMTP_PASS=... php -S localhost:8000`, or `SetEnv` in Apache/.htaccess on the host).
 
 ## Credits
 

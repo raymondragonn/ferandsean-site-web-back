@@ -65,8 +65,8 @@ if ($method === 'POST') {
         $mail->isSMTP();
         $mail->Host = 'smtp.hostinger.com';
         $mail->SMTPAuth = true;
-        $mail->Username = 'hello@ferandsean.com';
-        $mail->Password = 'F3R&S34N@wedding';
+        $mail->Username = getenv('SMTP_USER');
+        $mail->Password = getenv('SMTP_PASS');
         $mail->SMTPSecure = 'ssl'; // 'ssl'
         $mail->Port = 465;
 
